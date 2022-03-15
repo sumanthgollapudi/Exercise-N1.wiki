@@ -5,7 +5,7 @@ URL : https://immense-brook-16940.herokuapp.com/
 ![Screenshot (141)](https://user-images.githubusercontent.com/28772345/158327456-c9974cf8-a16c-4945-b41e-e2ec5229abd7.png)
 
 
-2. /DB
+2. /db
 URL : https://immense-brook-16940.herokuapp.com/db
 
 
