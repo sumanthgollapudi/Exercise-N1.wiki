@@ -1,7 +1,9 @@
 1.Home page URL
-URL : https://immense-brook-16940.herokuapp.com
+URL : https://immense-brook-16940.herokuapp.com/
+
 2.Screenshot for Homepage
-![Screenshot (140)](https://user-images.githubusercontent.com/28772345/158327176-623aa9bb-d4ef-4255-879e-cc88d7334984.png)
+![Screenshot (141)](https://user-images.githubusercontent.com/28772345/158327456-c9974cf8-a16c-4945-b41e-e2ec5229abd7.png)
+
 
 2. URL FOR  DB
 URL : https://immense-brook-16940.herokuapp.com/db
